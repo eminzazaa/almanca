@@ -1,0 +1,3 @@
+/* Senaryo = bağlam sırası (yeni kartlar da bu sırayla gelir) ve konuşma metni temizleyicisi (ses dosyası anahtarı bunun çıktısıdır). */
+var SCEN_ORDER=["kennenlernen","baecker","supermarkt","fahrkarte","weg","smalltalk","arzt1","arzt2","apotheke","restaurant","wohnung","wg","heizung","buergeramt","bank","post","vorstellung","gehalt","nachfragen","arbeitstag","labor","it","krank","verschieben","kleidung","umtausch","handy","familie","freizeit","geburtstag","wetter","gefuehle","hotel","zugausfall","nachbarn","auslaender","uni","planen_abschied","planen_umzug","planen_ausflug"];
+var scenSay=t=>t.replace(/\s*\([^)]*\)/g,'').replace(/…/g,'').replace(/\s*\/\s*/g,', ').replace(/\s+/g,' ').replace(/\s+([.,!?])/g,'$1').trim();
